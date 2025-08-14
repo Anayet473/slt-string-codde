@@ -1,0 +1,14 @@
+#include<bits/stdc++.h>
+using namespace std;
+int main(){
+string s;
+int sum=0;
+ cin>>s;
+  for(auto u:s){
+    sum+=u-'0';
+
+  }
+  cout<<sum;
+ return 0;
+}
+
